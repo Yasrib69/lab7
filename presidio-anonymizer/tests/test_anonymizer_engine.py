@@ -277,8 +277,20 @@ def test_given_unsorted_input_then_merged_correctly():
 from unittest import mock
 @mock.patch("presidio_anonymizer.anonymizer_engine.logger")
 def test_given_conflict_input_then_merged_correctly(mock_logger):
-    # replace the following `pass` line with your test implementation
-    pass
+    engine = AnonymizerEngine()
+    text = "I'm George Washington Square Park."
+
+    # Conflict: PERSON inside LOCATION; LOCATION should win and cover the whole place name
+    original = [
+        RecognizerResult(entity_type="PERSON", start=4, end=21, score=0.9),  # "George Washington"
+        RecognizerResult(entity_type="LOCATION", start=4, end=33, score=0.9),  # "George Washington Square Park"
+        # end is exclusive; 33 is right after the 'k' in "Park"
+    ]
+
+    result = engine.anonymize(text, original)
+
+    assert result.text == "I'm <LOCATION>."
+    mock_logger.debug.assert_called()
 
 
 def _operate(
