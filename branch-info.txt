@@ -1,18 +1,27 @@
 Branches in this repo (with details):
 
+- dependabot/docker/presidio-anonymizer/python-3.14-windowsservercore
+  SHA: dab634362f802c76f302e81f2dac5e7f839dfccc
+  Commits: 2
+  Recent commits:
+    dab6343 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T13:48:26Z | Bump python in /presidio-anonymizer
+    856be79 | Author: Yasrib Yasir Farook <147358737+Yasrib69@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T09:46:48-04:00 | Initial commit
 - dependabot/github_actions/actions/checkout-5
-  SHA: 09d69c0e3d72b57c38d2c4ca797d32b8e6e5e8ae
+  SHA: a747a6031eb7adbcb58b6f16b6ad1812eb609783
+  Commits: 2
+  Recent commits:
+    a747a60 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T13:47:58Z | Bump actions/checkout from 3 to 5
+    856be79 | Author: Yasrib Yasir Farook <147358737+Yasrib69@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T09:46:48-04:00 | Initial commit
+- lab7
+  SHA: 0222f8bc13ffc4fa5a93fd95e0f06c2f946d06ed
+  Commits: 2
+  Recent commits:
+    0222f8b | Author: Ubuntu <ubuntu@ip-172-31-43-223.ec2.internal> | Committer: Ubuntu <ubuntu@ip-172-31-43-223.ec2.internal> | Date: 2025-10-09T18:04:07Z | Added logger.debug assertion to conflict resolution test
+    856be79 | Author: Yasrib Yasir Farook <147358737+Yasrib69@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T09:46:48-04:00 | Initial commit
+- main
+  SHA: f00f960d58c7ec53df09d6cf716e221062a3cb1f
   Commits: 3
   Recent commits:
-    09d69c0 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-09-30T16:57:58Z | Bump actions/checkout from 3 to 5
-    14ea444 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-09-30T16:57:27Z | Auto-update branch-info.txt
-    995465d | Author: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Committer: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Date: 2025-09-30T16:55:33Z | first commit
-- main
-  SHA: 04c382c75bf3a45aaa42c1225fc77fa5c2d5f017
-  Commits: 8
-  Recent commits:
-    04c382c | Author: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Committer: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Date: 2025-10-02T15:41:35Z | prep for task 4
-    a26a738 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-02T15:33:27Z | Auto-update branch-info.txt
-    0bbe8c0 | Author: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Committer: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Date: 2025-10-02T15:31:13Z | prep for task1
-    d3235a0 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-02T15:23:21Z | Auto-update branch-info.txt
-    4b55b1c | Author: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Committer: Test Student <144061513+teststudentcosc381@users.noreply.github.com> | Date: 2025-10-02T15:23:05Z | fix for the last task
+    f00f960 | Author: Yasrib Yasir <yfarook@emich.edu> | Committer: Yasrib Yasir <yfarook@emich.edu> | Date: 2025-10-09T18:24:31Z | Lab7: tasks 2–4 per rubric (decorator patch + return_value; operator_name/type; parametrize valid keys)
+    0222f8b | Author: Ubuntu <ubuntu@ip-172-31-43-223.ec2.internal> | Committer: Ubuntu <ubuntu@ip-172-31-43-223.ec2.internal> | Date: 2025-10-09T18:04:07Z | Added logger.debug assertion to conflict resolution test
+    856be79 | Author: Yasrib Yasir Farook <147358737+Yasrib69@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T09:46:48-04:00 | Initial commit
